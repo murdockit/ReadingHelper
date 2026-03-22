@@ -1,0 +1,73 @@
+.home-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px 16px 16px;
+  gap: 16px;
+}
+
+.home-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.home-logo {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.home-title {
+  font-size: var(--font-size-md);
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+  flex: 1;
+  min-height: 0;
+}
+
+.activity-card {
+  background: var(--card-color);
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+  transition: transform 0.15s, box-shadow 0.15s;
+  min-height: 120px;
+}
+
+.activity-card:active {
+  transform: scale(0.95);
+  box-shadow: var(--shadow-hover);
+}
+
+.activity-emoji {
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  line-height: 1;
+}
+
+.activity-label {
+  font-size: var(--font-size-sm);
+  color: white;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.activity-desc {
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  color: rgba(255,255,255,0.85);
+  text-align: center;
+  font-weight: 500;
+}

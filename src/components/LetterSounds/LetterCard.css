@@ -1,0 +1,65 @@
+.letter-card {
+  background: var(--letter-color);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 4px;
+  aspect-ratio: 1;
+  position: relative;
+  overflow: visible;
+  transition: transform 0.1s;
+}
+
+.letter-card--vowel {
+  border: 3px solid white;
+  box-shadow: var(--shadow), 0 0 0 2px var(--letter-color);
+}
+
+.letter-card--active {
+  animation: bounce 0.5s ease;
+}
+
+.letter-card:active {
+  transform: scale(0.92);
+}
+
+.letter-card__letter {
+  font-size: clamp(1.4rem, 4.5vw, 2.8rem);
+  color: white;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  line-height: 1;
+}
+
+.letter-card__popup {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border-radius: 12px;
+  box-shadow: var(--shadow-hover);
+  padding: 6px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  animation: pop-in 0.25s ease;
+  z-index: 10;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.letter-card__emoji {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.letter-card__word {
+  font-size: 0.8rem;
+  color: var(--text);
+  font-weight: 700;
+  text-transform: capitalize;
+}

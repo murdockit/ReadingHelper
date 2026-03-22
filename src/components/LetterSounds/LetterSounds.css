@@ -1,0 +1,18 @@
+.letters-screen {
+  overflow: hidden;
+}
+
+.letters-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 8px;
+}
+
+@media (max-width: 480px) {
+  .letters-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

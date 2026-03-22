@@ -1,0 +1,58 @@
+.flashcard-wrapper {
+  flex: 1;
+  perspective: 1000px;
+  cursor: pointer;
+  display: flex;
+  min-height: 0;
+}
+
+.flashcard {
+  width: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+  border-radius: var(--card-radius);
+}
+
+.flashcard--flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-front,
+.flashcard-back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: var(--card-radius);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+  gap: 16px;
+}
+
+.flashcard-front {
+  background: var(--color-sight);
+}
+
+.flashcard-back {
+  background: #4ECDC4;
+  transform: rotateY(180deg);
+}
+
+.flashcard-word {
+  font-size: clamp(4rem, 18vw, 9rem);
+  color: white;
+  text-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  line-height: 1;
+}
+
+.flashcard-word--back {
+  font-size: clamp(3rem, 14vw, 7rem);
+}
+
+.flashcard-heard {
+  font-size: var(--font-size-md);
+  color: rgba(255,255,255,0.9);
+}
