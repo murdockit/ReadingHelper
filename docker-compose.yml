@@ -2,5 +2,5 @@ services:
   reading-helper:
     build: .
     ports:
-      - "8080:8080"
+      - "5135:5135"
     restart: unless-stopped
