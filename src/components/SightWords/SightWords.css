@@ -1,0 +1,72 @@
+.sightwords-screen {
+  gap: 16px;
+}
+
+.sw-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.sw-progress-bar {
+  flex: 1;
+  height: 12px;
+  background: #E0E0E0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.sw-progress-fill {
+  height: 100%;
+  background: var(--color-sight);
+  border-radius: 6px;
+  transition: width 0.3s ease;
+}
+
+.sw-progress-label {
+  font-size: var(--font-size-sm);
+  color: #888;
+  white-space: nowrap;
+}
+
+.sw-nav {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding-bottom: 8px;
+}
+
+.sw-nav-btn {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: var(--shadow);
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sw-nav-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.sw-hear-btn {
+  flex: 1;
+  max-width: 220px;
+  height: 72px;
+  border-radius: 36px;
+  background: var(--color-sight);
+  color: white;
+  font-size: var(--font-size-sm);
+  box-shadow: var(--shadow);
+}
+
+.sw-hear-btn:active {
+  transform: scale(0.95);
+}

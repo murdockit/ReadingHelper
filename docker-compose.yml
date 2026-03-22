@@ -1,0 +1,6 @@
+services:
+  reading-helper:
+    build: .
+    ports:
+      - "513:513"
+    restart: unless-stopped
